@@ -1,0 +1,6 @@
+[submodule "Skills/RE4UHDMakeLit"]
+	path = Skills/RE4UHDMakeLit
+	url = https://github.com/YEMENI-modder/RE4UHDMakeLit
+[submodule "Skills/RE4UHDExePatch"]
+	path = Skills/RE4UHDExePatch
+	url = https://github.com/YEMENI-modder/RE4UHDExePatch
