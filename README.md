@@ -1,5 +1,7 @@
 # RE4UhdModdingHub
 
+**English** | [العربية](./README.ar.md)
+
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=YEMENI-modder.RE4UhdModdingHub)
 [![GitHub Stars](https://img.shields.io/github/stars/YEMENI-modder/RE4UhdModdingHub?style=flat&color=yellow)](https://github.com/YEMENI-modder/RE4UhdModdingHub/stargazers)
 
@@ -9,7 +11,7 @@ This repository brings together tutorials, tools, and resources in one place. It
 
 ---
 
-## اختر اللغة / Choose Language
+## اختر لغة الشروحات والأدوات / Choose Tools & Tutorials Language
 
 **[→ العربية](./Arabic.md)**
 
@@ -22,6 +24,14 @@ This repository brings together tutorials, tools, and resources in one place. It
 A collection of **170+ codes** gathered in one place.
 
 **[→ Browse Codes](./codes)**
+
+---
+
+## Browse Skills
+
+A collection of **Claude Skills** for RE4 UHD modding.
+
+**[→ Browse Skills](./Skills)**
 
 ---
 
