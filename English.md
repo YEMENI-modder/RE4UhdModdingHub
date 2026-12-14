@@ -55,7 +55,8 @@
 |---|---|---|---|
 | **Re4QuadRemake** | A modified and improved version of Re4QuadExtremeEditor | [YEMENI](https://github.com/YEMENI-modder) | [Repository link](https://github.com/YEMENI-modder/Re4QuadRemake) |
 | **Re4QuadNewAge** | The new generation of Re4QuadExtremeEditor | [JADERLINK](https://github.com/JADERLINK) | [Repository link](https://github.com/JADERLINK/Re4QuadNewAge) |
-| **RE4QuadX** | A modified and improved version of Re4QuadExtremeEditor | [r3nzk](https://github.com/r3nzk) | [Repository link](https://github.com/r3nzk/Re4QuadX) |
+| **Re4QuadNewAge-Modded** | A modified and improved version of Re4QuadNewAge | [Nawafxxxr](https://github.com/Nawafxxxr) | [Repository link](https://github.com/Nawafxxxr/Re4QuadNewAge-Modded) |
+| **RE4QuadX** | A modified and improved version of Re4QuadNewAge | [r3nzk](https://github.com/r3nzk) | [Repository link](https://github.com/r3nzk/Re4QuadX) |
 | **Re4QuadExtremeEditor** | The original version — enemy, item, and event editing | [JADERLINK](https://github.com/JADERLINK) | [Repository link](https://github.com/JADERLINK/Re4QuadExtremeEditor) |
 
 ### Specific File Modding Tools
@@ -66,8 +67,8 @@ _In progress._
 
 | Name | Description | By | Link |
 |---|---|---|---|
-| **RE4Tweaks** | The most important DLL for the game — improves, modifies, and adds some new features | nipkownix + emoose | [Repository link](https://github.com/nipkownix/re4_tweaks) |
-| **Player7z DLL Free** | Most complete DLL with most complex features, has a paid version for even more innovative functionalities and gets updated frequently. | Player7z | [Download](https://www.mediafire.com/folder/aqm7heaye59jq/FREE) |
+| **RE4Tweaks** | The most important DLL for the game — improves, modifies, and adds some new features | [nipkownix](https://github.com/nipkownix) + [emoose](https://github.com/emoose) | [Repository link](https://github.com/nipkownix/re4_tweaks) |
+| **Player7z DLL Free** | Most complete DLL with most complex features, has a paid version for even more innovative functionalities and gets updated frequently. | [Player7z](https://github.com/Player7z) | [Download](https://www.mediafire.com/folder/aqm7heaye59jq/FREE) |
 | **raz0r DLL** | One of the best and most complex DLLs — hides Ashley in any area, locks doors with keys, and many other things | Raz0rrrr | [Download](https://www.nexusmods.com/residentevil4/mods/32?tab=files&file_id=78) |
 | **Qingsheng DLL** | One of the easiest and simplest DLLs — lets you change enemy limits, increase memory, and more | Qingsheng | [Download](https://www.mediafire.com/file/1ydtz6b0w7cr5ho/Qingsheng_DLL.zip/file) |
 | **Kreed DLL** | Not really a DLL for modding. It is best used with Qingsheng DLL | Kreed | [Download](https://www.mediafire.com/file/10vvwzpq91ii9rq/DLL_KREED.zip/file) |

@@ -1,6 +1,6 @@
 # RE4UhdModdingHub — العربية
 
-**[← الرئيسية](./README.md)**
+**[← الرئيسية](./README.ar.md)**
 
 ---
 
@@ -55,7 +55,8 @@
 |---|---|---|---|
 | **Re4QuadRemake** | نسخة معدّلة ومحسّنة من Re4QuadExtremeEditor | [YEMENI](https://github.com/YEMENI-modder) | [رابط المستودع](https://github.com/YEMENI-modder/Re4QuadRemake) |
 | **Re4QuadNewAge** | الجيل الجديد من Re4QuadExtremeEditor | [JADERLINK](https://github.com/JADERLINK) | [رابط المستودع](https://github.com/JADERLINK/Re4QuadNewAge) |
-| **RE4QuadX** | نسخة معدّلة ومحسّنة من Re4QuadExtremeEditor | [r3nzk](https://github.com/r3nzk) | [رابط المستودع](https://github.com/r3nzk/Re4QuadX) |
+| **Re4QuadNewAge-Modded** | نسخة معدّلة ومحسّنة من Re4QuadNewAge | [Nawafxxxr](https://github.com/Nawafxxxr) | [رابط المستودع](https://github.com/Nawafxxxr/Re4QuadNewAge-Modded) |
+| **RE4QuadX** | نسخة معدّلة ومحسّنة من Re4QuadNewAge | [r3nzk](https://github.com/r3nzk) | [رابط المستودع](https://github.com/r3nzk/Re4QuadX) |
 | **Re4QuadExtremeEditor** | النسخة الأصلية — تعديل الأعداء والآيتمز والإيفنتات | [JADERLINK](https://github.com/JADERLINK) | [رابط المستودع](https://github.com/JADERLINK/Re4QuadExtremeEditor) |
 
 ### أدوات تعديل ملفات محددة
@@ -66,8 +67,8 @@ _قيد الإضافة._
 
 | الاسم | الوصف | من قبل | الرابط |
 |---|---|---|---|
-| **RE4Tweaks** | أهم DLL للعبة — يحسّن ويعدل ويضيف بعض الأشياء الجديدة | nipkownix + emoose | [رابط المستودع](https://github.com/nipkownix/re4_tweaks) |
-| **Player7z DLL Free** | ملف DLL الأكثر اكتمالاً والذي يضم الميزات الأكثر تعقيداً، ويتوفر منه إصدار مدفوع يوفر وظائف أكثر ابتكاراً، ويتم تحديثه بشكل متكرر. | Player7z | [Download](https://www.mediafire.com/folder/aqm7heaye59jq/FREE) |
+| **RE4Tweaks** | أهم DLL للعبة — يحسّن ويعدل ويضيف بعض الأشياء الجديدة | [nipkownix](https://github.com/nipkownix) + [emoose](https://github.com/emoose) | [رابط المستودع](https://github.com/nipkownix/re4_tweaks) |
+| **Player7z DLL Free** | ملف DLL الأكثر اكتمالاً والذي يضم الميزات الأكثر تعقيداً، ويتوفر منه إصدار مدفوع يوفر وظائف أكثر ابتكاراً، ويتم تحديثه بشكل متكرر. | [Player7z](https://github.com/Player7z) | [Download](https://www.mediafire.com/folder/aqm7heaye59jq/FREE) |
 | **DLL raz0r** | من أفضل الـ DLLs وأعقدها — يخفي أشلي بأي منطقة، يقفل الأبواب بالمفاتيح، وأشياء كثيرة | Raz0rrrr | [تحميل](https://www.nexusmods.com/residentevil4/mods/32?tab=files&file_id=78) |
 | **Qingsheng DLL** | من أسهل وأبسط الـ DLLs — يمديك تعدل ليمت الأعداء وتزود الميموري وغيرها | Qingsheng | [تحميل](https://www.mediafire.com/file/1ydtz6b0w7cr5ho/Qingsheng_DLL.zip/file) |
 | **Kreed DLL** | من أغرب الـ DLLs وقليل استخدامه في المودات | Kreed | [تحميل](https://www.mediafire.com/file/10vvwzpq91ii9rq/DLL_KREED.zip/file) |
@@ -219,4 +220,4 @@ _قيد الإضافة._
 
 ---
 
-**[← الرئيسية](./README.md)**
+**[← الرئيسية](./README.ar.md)**
