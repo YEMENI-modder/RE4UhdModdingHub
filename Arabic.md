@@ -68,7 +68,7 @@ _قيد الإضافة._
 | الاسم | الوصف | من قبل | الرابط |
 |---|---|---|---|
 | **RE4Tweaks** | أهم DLL للعبة — يحسّن ويعدل ويضيف بعض الأشياء الجديدة | [nipkownix](https://github.com/nipkownix) + [emoose](https://github.com/emoose) | [رابط المستودع](https://github.com/nipkownix/re4_tweaks) |
-| **Player7z DLL Free** | ملف DLL الأكثر اكتمالاً والذي يضم الميزات الأكثر تعقيداً، ويتوفر منه إصدار مدفوع يوفر وظائف أكثر ابتكاراً، ويتم تحديثه بشكل متكرر. | [Player7z](https://github.com/Player7z) | [Download](https://www.mediafire.com/folder/aqm7heaye59jq/FREE) |
+| **Player7z DLL Free** | ملف DLL الأكثر اكتمالاً والذي يضم الميزات الأكثر تعقيداً، ويتوفر منه إصدار مدفوع يوفر وظائف أكثر ابتكاراً، ويتم تحديثه بشكل متكرر. | [Player7z](https://www.youtube.com/@Player-7z) | [رابط المستودع](https://github.com/Player7z/re4UHD_Advanced_DLL) |
 | **DLL raz0r** | من أفضل الـ DLLs وأعقدها — يخفي أشلي بأي منطقة، يقفل الأبواب بالمفاتيح، وأشياء كثيرة | Raz0rrrr | [تحميل](https://www.nexusmods.com/residentevil4/mods/32?tab=files&file_id=78) |
 | **Qingsheng DLL** | من أسهل وأبسط الـ DLLs — يمديك تعدل ليمت الأعداء وتزود الميموري وغيرها | Qingsheng | [تحميل](https://www.mediafire.com/file/1ydtz6b0w7cr5ho/Qingsheng_DLL.zip/file) |
 | **Kreed DLL** | من أغرب الـ DLLs وقليل استخدامه في المودات | Kreed | [تحميل](https://www.mediafire.com/file/10vvwzpq91ii9rq/DLL_KREED.zip/file) |
