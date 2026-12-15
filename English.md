@@ -68,7 +68,7 @@ _In progress._
 | Name | Description | By | Link |
 |---|---|---|---|
 | **RE4Tweaks** | The most important DLL for the game — improves, modifies, and adds some new features | [nipkownix](https://github.com/nipkownix) + [emoose](https://github.com/emoose) | [Repository link](https://github.com/nipkownix/re4_tweaks) |
-| **Player7z DLL Free** | Most complete DLL with most complex features, has a paid version for even more innovative functionalities and gets updated frequently. | [Player7z]([https://github.com/Player7z](https://www.youtube.com/@Player-7z)) | [Download]([https://www.mediafire.com/folder/aqm7heaye59jq/FREE](https://github.com/Player7z/re4UHD_Advanced_DLL)) |
+| **Player7z DLL Free** | Most complete DLL with most complex features, has a paid version for even more innovative functionalities and gets updated frequently. | [Player7z](https://www.youtube.com/@Player-7z) | [Repository link](https://github.com/Player7z/re4UHD_Advanced_DLL) |
 | **raz0r DLL** | One of the best and most complex DLLs — hides Ashley in any area, locks doors with keys, and many other things | Raz0rrrr | [Download](https://www.nexusmods.com/residentevil4/mods/32?tab=files&file_id=78) |
 | **Qingsheng DLL** | One of the easiest and simplest DLLs — lets you change enemy limits, increase memory, and more | Qingsheng | [Download](https://www.mediafire.com/file/1ydtz6b0w7cr5ho/Qingsheng_DLL.zip/file) |
 | **Kreed DLL** | Not really a DLL for modding. It is best used with Qingsheng DLL | Kreed | [Download](https://www.mediafire.com/file/10vvwzpq91ii9rq/DLL_KREED.zip/file) |
