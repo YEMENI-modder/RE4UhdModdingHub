@@ -77,6 +77,7 @@ _In progress._
 
 | Name | Description | Created by | Download link |
 |---|---|---|---|
+| **Enhanced Master ETM and ITM** | Enhanced version of the Master ITM-ETM of Keto fixing many textures and effects. Works for UHD and HDP | Player7z | [Download](https://github.com/Player7z/re4UHD_Advanced_DLL/releases/tag/enhanced-master-etm-itm) |
 | **Master ITM and ETM** | Fixes issues where ETS or ITA do not appear | Keto | [Download](https://www.mediafire.com/file/wqkts08v56dygag/Flawless_Master_ITM_%2B_ETM_Update_5.rar/file) |
 | **Xfile+Xscar** | Important for Re4Quad versions to display enemies and maps | [JADERLINK](https://github.com/JADERLINK) | [Download](https://www.mediafire.com/file/ln05hjl9yce8haa/Xfile%2BXscar.rar/file) |
 | **Xfile+Xscar HD** | Important for Re4Quad versions to display enemies and maps — in HD resolution | [YEMENI](https://github.com/YEMENI-modder) | [Download](https://www.mediafire.com/file/2fijuplkiej1uyy/Xfile%2BXcar_Hd_(without_Enemy).zip/file) |
