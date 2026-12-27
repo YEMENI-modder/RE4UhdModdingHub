@@ -9,7 +9,6 @@ This repository is maintained and improved by the following contributors.
 ## Contributors
 
 - **[Player7z](https://github.com/Player7z)**
-- **[Rxuf](https://github.com/Nawafxxxr)**
 
 Contributors who have helped improve this repository through documentation, tutorials, tools, fixes, organization, or other contributions will be listed here.
 
