@@ -35,6 +35,14 @@
 
 ---
 
+## تفكيك وتحليل نسخة UHD
+
+**Re4Uhd** تفكيك وتحليل لملف `bio4.exe`: فيه 18,639 دالة بعناوين 1.0.6 و1.1.0، والـ structs، وأدوات بحث، ودليل للمودات.
+
+**[← افتح Re4Uhd](https://github.com/YEMENI-modder/Re4Uhd/blob/main/README.ar.md)**
+
+---
+
 ## تبي تضيف أداة أو شرح أو كود جديد؟
 
 **[+ اعمل Fork للمستودع](https://github.com/YEMENI-modder/RE4UhdModdingHub/fork)**

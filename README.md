@@ -35,6 +35,14 @@ A collection of **Claude Skills** for RE4 UHD modding.
 
 ---
 
+## UHD Decompilation & Analysis
+
+**Re4Uhd** is a named decompilation and analysis of `bio4.exe`: 18,639 functions with addresses for 1.0.6 and 1.1.0, structs, search tools, and a modding guide.
+
+**[→ Open Re4Uhd](https://github.com/YEMENI-modder/Re4Uhd)**
+
+---
+
 ## Want to Add a New Tool, Tutorial, Or Code?
 
 **[+ Fork this repository](https://github.com/YEMENI-modder/RE4UhdModdingHub/fork)**
